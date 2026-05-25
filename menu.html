@@ -1,0 +1,372 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffeetruck Menü</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- SAYFA ÜST BARI: menü sayfası navigasyonu -->
+    <header>
+        <div class="logo">
+            <a href="index.html">CoffeeTruck</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="menu.html" class="active">Menü</a></li>
+                <li><a href="ckahveler.html">Kahveler</a></li>
+                <li><a href="adres-iletisim.html">Adres ve İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MENÜ BÖLÜMÜ: kategori kartları ve açılır içerikler -->
+    <main class="menu-wrapper">
+        
+        <!-- Kategori: Filtre Kahveler -->
+        <div class="menu-accordion-item">
+            <img src="filtre-kahve.jpg" alt="Filtre Kahveler" class="category-banner">
+            
+            <button class="accordion-header">
+                Filter Coffees & Filtre Kahveler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                        <div class="category-note">Fresh flavors with different beans and brewing methods.</div>
+                    
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Filter with Rwanda</div><div class="product-desc">With Rwanda coffee beans.</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Filter with Peru</div><div class="product-desc">With Peru coffee beans.</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Filter with Ethiopia Yirgacheffe</div><div class="product-desc">With Ethiopia Yirgacheffe coffee beans.</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">V60 with Costa Rica</div><div class="product-desc">With Costa Rica coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">V60 with Rwanda</div><div class="product-desc">With Rwanda coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">V60 with Peru</div><div class="product-desc">With Peru coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">V60 with Ethiopia Yirgacheffe</div><div class="product-desc">With Ethiopia Yirgacheffe coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chemex with Costa Rica</div><div class="product-desc">With Costa Rica coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chemex with Rwanda</div><div class="product-desc">With Rwanda coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chemex with Peru</div><div class="product-desc">With Peru coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chemex with Ethiopia Yirgacheffe</div><div class="product-desc">With Ethiopia Yirgacheffe coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Syphon with Rwanda</div><div class="product-desc">With Rwanda coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Syphon with Costa Rica</div><div class="product-desc">With Costa Rica coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Syphon with Peru</div><div class="product-desc">With Peru coffee beans.</div></div><div class="product-price"></div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Syphon with Ethiopia Yirgacheffe</div><div class="product-desc">With Ethiopia Yirgacheffe.</div></div><div class="product-price"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori: Soğuk Kahveler -->
+        <div class="menu-accordion-item">
+            <img src="soguk-kahve.jpg" alt="Soğuk Kahveler" class="category-banner">
+            
+            <button class="accordion-header">
+                Iced Coffee & Soğuk Kahveler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Strawberry Matcha Latte</div></div><div class="product-price">370₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Japanese Cold Brew</div></div><div class="product-price">170₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Filtre</div></div><div class="product-price">175₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Americano</div></div><div class="product-price">170₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Cold Brew</div></div><div class="product-price">160₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice V60</div></div><div class="product-price">150₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çift Kişilik Ice V60</div></div><div class="product-price">290₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Latte</div></div><div class="product-price">185₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Crème Brûlée Latte</div><div class="product-desc">(Cold Foam Crème Brûlée, Brown Sugar)</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Coconut Latte</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Caramel Latte</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Pumpkin Spice Latte</div><div class="product-desc">(Kabak Baharatı)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Roasted Almond Latte</div><div class="product-desc">(Kavrulmuş Badem)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Crème Brûlée Frappé</div><div class="product-desc">(Crème Brûlée, Vanilla, Brown Sugar)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Chocolate Cookie Latte</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Hazelnut Latte</div><div class="product-desc">(Badem)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Vanilla Latte</div><div class="product-desc">(Vanilya)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Salted Caramel Latte</div><div class="product-desc">(Tuzlu Karamel)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Spanish Latte</div><div class="product-desc">(Espresso with Condensed Milk)</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Lotus Latte</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Toffee Nut Latte</div><div class="product-desc">(Fındık, Karamel)</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Chocolate Mocha</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice White Mocha</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Truck Mocha</div><div class="product-desc">(Dondurmalı)</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Spanish Latte</div><div class="product-desc">(Espresso with Condensed Milk)</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Frappé</div></div><div class="product-price">195₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ice Matcha Latte</div><div class="product-desc">(Matcha Tozu ile Süt)</div></div><div class="product-price">370₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Cookies In Cream</div></div><div class="product-price">200₺</div></div>
+                    
+                    <div class="category-note">Ekstra Süt +15TL Ekstra şurup +20TL Ekstra Shot + 30TL</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori: Sıcak Kahveler -->
+        <div class="menu-accordion-item">
+            <img src="sicak-kahve.jpg" alt="Sıcak Kahveler" class="category-banner">
+            
+            <button class="accordion-header">
+                Hot Coffees & Sıcak Kahveler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Single Espresso</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Double Espresso</div></div><div class="product-price">130₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Filtre Kahve</div></div><div class="product-price">150₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Americano</div></div><div class="product-price">150₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">V60</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çift Kişilik V60</div></div><div class="product-price">250₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chemex</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çift Kişilik Chemex</div></div><div class="product-price">350₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Syphon</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Irish Cream Americano</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Latte</div></div><div class="product-price">175₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Crème Brûlée Latte</div><div class="product-desc">(Crème Brûlée, Brown Sugar)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Roasted Almond Latte</div><div class="product-desc">(Kavrulmuş Badem)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Caramel Latte</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Praline Latte</div><div class="product-desc">(Ceviz ve Şeker karışımından oluşan praline aroması)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Raspberry White Mocha</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chocolate Cookie Latte</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Hazelnut Latte</div><div class="product-desc">(Badem)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Spanish Latte</div><div class="product-desc">(Yoğunlaştırılmış Süt ile Espresso)</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Pumpkin Spice Latte</div><div class="product-desc">(Kabak Baharatı)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Salted Caramel Latte</div><div class="product-desc">(Tuzlu Karamel)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Lotus Latte</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Vanilla Latte</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Matcha Latte</div><div class="product-desc">(Matcha Tozu ile Süt)</div></div><div class="product-price">350₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Toffee Nut Latte</div><div class="product-desc">(Fındık, Karamel)</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Flat White</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Cortado</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Macchiato</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Caramel Macchiato</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Cappuccino</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chocolate Mocha</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">White Chocolate Mocha</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Türk Kahvesi</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Double Türk Kahvesi</div></div><div class="product-price">175₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Aromalı Türk Kahvesi</div><div class="product-desc">(Dibek, Menengiç, Damla sakız)</div></div><div class="product-price">130₺</div></div>
+                    <div class="category-note">Ekstra Süt +15TL Ekstra şurup +20TL Ekstra Shot + 30TL</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori: Sıcak İçecekler -->
+        <div class="menu-accordion-item">
+            <img src="sicak-icecek.jpg" alt="Sıcak İçecekler" class="category-banner">
+            
+            <button class="accordion-header">
+                Hot Drinks & Sıcak İçecekler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çay</div><div class="product-desc">Tea</div></div><div class="product-price">60₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Kupa Çay</div><div class="product-desc">Mug of tea</div></div><div class="product-price">100₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Sıcak Çikolata</div><div class="product-desc">Hot Chocolate</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chai Tea Latte</div></div><div class="product-price">160₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Salep</div><div class="product-desc">Sahlep</div></div><div class="product-price">180₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori: Soğuk İçecekler -->
+        <div class="menu-accordion-item">
+            <img src="soguk-icecek.jpg" alt="Soğuk İçecekler" class="category-banner">
+            
+            <button class="accordion-header">
+                Cold Drinks & Soğuk İçecekler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Su</div><div class="product-desc">Water</div></div><div class="product-price">40₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Soda</div><div class="product-desc">Soda Water</div></div><div class="product-price">90₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Churchill</div></div><div class="product-price">100₺</div></div>
+                    <div class="category-note">Ekstra Limon+15TL Ekstra Buz+20TL</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="kokteyl.jpg" alt="Kokteyler" class="category-banner">
+            
+            <button class="accordion-header">
+                Cocktails & Kokteyler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Mayhoş</div><div class="product-desc">(Hibiscus, Limonata, Nar, Yaban Mersini)</div></div><div class="product-price">240₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ekşim Truck</div><div class="product-desc">(Limonata, Yeşil Çay, Menta Cubano, Dry Bitter Orange, Limon, Elma)</div></div><div class="product-price">240₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Matcha & Mango</div><div class="product-desc">(Süt, Mango, Matcha Tozu)</div></div><div class="product-price">370₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Panda</div><div class="product-desc">(Çikolata, Karadut, Kesme Dondurma, Buz, Süt)</div></div><div class="product-price">240₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Oreo Shake</div><div class="product-desc">(Dondurma, Süt, Oreo, Vanilya)</div></div><div class="product-price">240₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="milkshake.jpg" alt="Milkshakeler" class="category-banner">
+            
+            <button class="accordion-header">
+                Milkshake
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Yabanmersini</div><div class="product-desc">Blueberryy</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Karadut</div><div class="product-desc">Black Mulberry</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Orman Meyvesi</div><div class="product-desc">Forest Fruit</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çilek</div><div class="product-desc">Strawberry</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Böğürtlen</div><div class="product-desc">Blackberry</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Mango</div></div><div class="product-price">210₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çikolata</div><div class="product-desc">Chocolate</div></div><div class="product-price">210₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="frozen.jpg" alt="Frozen" class="category-banner">
+            
+            <button class="accordion-header">
+                Frozen
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Yaban Mersini</div><div class="product-desc">Blueberries</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Karadut</div><div class="product-desc">Black Mulberry</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Orman Meyvesi</div><div class="product-desc">Forest Fruit</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Böğürtlen</div><div class="product-desc">Blackberry</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Mango</div></div><div class="product-price">200₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çilek</div><div class="product-desc">Strawberry</div></div><div class="product-price">200₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="smoothie.jpg" alt="Smoothie" class="category-banner">
+            
+            <button class="accordion-header">
+                Smoothie
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Yaban Mersini</div><div class="product-desc">Blueberries</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Karadut</div><div class="product-desc">Black Mulberry</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Orman Meyvesi</div><div class="product-desc">Forest Fruit</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Böğürtlen</div><div class="product-desc">Blackberry</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Mango</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çilek</div><div class="product-desc">Strawberry</div></div><div class="product-price">220₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="bitki-cay.jpg" alt="Çay" class="category-banner">
+            
+            <button class="accordion-header">
+                Herbal Teas & Bitki Çayları
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Kış Çayı</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ihlamur</div><div class="product-desc">(Linden)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Yeşil Çay</div><div class="product-desc">(Green Tea)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Nane Limon</div><div class="product-desc">(Mint and Lemon)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Elma Tarçın</div><div class="product-desc">(Apple and Cinnamon)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Melisa Limon</div><div class="product-desc">(Lemon Balm Tea)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Ada Çayı</div><div class="product-desc">(Sage Tea)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Milk Oolong</div><div class="product-desc">(Süt ve su buharında bekletilerek hazırlanmış bir uzak doğu çayıdır)</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Detox</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Relax</div></div><div class="product-price">180₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Chai Masala</div></div><div class="product-price">180₺</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="aperatif.jpg" alt="Aperatifler" class="category-banner">
+            
+            <button class="accordion-header">
+                Aperatives & Aperatifler
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Truck Sandwich</div><div class="product-desc">(Marul, Beyaz peynir, Kaşar peyniri, Hindi Füme Macar salamı, Özel sos, Çıtır soğan.)</div></div><div class="product-price">240₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Orta Boy Sandwich</div><div class="product-desc">(Marul, Beyaz peynir, Kaşar peyniri, Hindi Füme , Macar salamı, Özel sos, Çıtır soğan.)</div></div><div class="product-price">120₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Kaşarlı Tost</div><div class="product-desc">Stager cheesed toast</div></div><div class="product-price">150₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Karışık Tost</div><div class="product-desc">(Sucuk, Kaşar peyniri.)</div></div><div class="product-price">160₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Truck Tost</div><div class="product-desc">(Ekşi Mayalı Köy Ekmeği, Domates, Kaşar peyniri, Beyaz peynir.)</div></div><div class="product-price">180₺</div></div>
+                    <div class="category-note">Ekstra Malzeme + 15TL</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-accordion-item">
+            <img src="tatli.jpg" alt="Tatlılar" class="category-banner">
+            
+            <button class="accordion-header">
+                Desserts & Tatlılar
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+                <div class="accordion-content-inner">
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Marlenka</div></div><div class="product-price">240₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Truck Kurabiye</div><div class="product-desc">Truck Cookies</div></div><div class="product-price">30₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Mini Suffle</div><div class="product-desc">+25TL Dondurma / Souffle +25TL for Ice cream</div></div><div class="product-price">160₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Sufle</div><div class="product-desc">+25TL Dondurma / Souffle +25TL for Ice cream</div></div><div class="product-price">220₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Elmalı Turta</div><div class="product-desc">Apple Pie</div></div><div class="product-price">190₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Affogato</div><div class="product-desc">(Dondurma, Espresso)</div></div><div class="product-price">170₺</div></div>
+                    <div class="menu-product"><div class="product-info"><div class="product-name">Çikolatalı Turta</div><div class="product-desc">Chocolate Pie</div></div><div class="product-price">145₺</div></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">COFFEE TRUCK</div>
+        <div class="copyright">&copy; 2026 CoffeeTruck. Tüm Hakları Saklıdır.</div>
+    </footer>
+
+    <script>
+        const accordionItems = document.querySelectorAll('.menu-accordion-item');
+
+        accordionItems.forEach(item => {
+            const header = item.querySelector('.accordion-header');
+            const image = item.querySelector('.category-banner'); // Resimleri de seçtik
+
+            // Tıklanma olayını bir fonksiyona bağladık
+            const toggleMenu = () => {
+                const isActive = item.classList.contains('active');
+                
+                // Önce hepsini kapat
+                accordionItems.forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.accordion-content').style.maxHeight = null;
+                });
+
+                // Eğer tıklanan zaten açık değilse, onu aç
+                if (!isActive) {
+                    item.classList.add('active');
+                    const content = item.querySelector('.accordion-content');
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            };
+
+            // Hem başlığa hem de fotoğrafa tıklama özelliği ekledim
+            if(header) header.addEventListener('click', toggleMenu);
+            if(image) image.addEventListener('click', toggleMenu);
+        });
+    </script>
+</body>
+</html>
